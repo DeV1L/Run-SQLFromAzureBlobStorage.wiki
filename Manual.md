@@ -22,3 +22,8 @@ During this you have to specify input parameters:
 * `SQLSERVERPORT` - your Azure SQL Database server port (if it 1433 - don't put anything); 
 * `DATABASE` - your Azure SQL Database name;
 * `SCRIPT` - name of file in blob storage should be executed (case sensitive).
+
+## Known issues
+If you have an error
+`Timeout expired.  The timeout period elapsed prior to completion of the operation or the server is not responding.`
+modify the `$Cmd.CommandTimeout` value in the script.
