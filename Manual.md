@@ -19,6 +19,6 @@ And change script variables: `$ResourceGroupName, $StorageAccountName, $Containe
 You can run it [manually](https://docs.microsoft.com/en-us/azure/automation/automation-starting-a-runbook#starting-a-runbook-with-the-azure-portal) or create a [schedule](https://docs.microsoft.com/en-us/azure/automation/automation-schedules).
 During this you have to specify input parameters:
 * `SQLSERVER` - your Azure SQL Database server name;
-* `SQLSERVERPORT` - your Azure SQL Database server port (basically 1433); 
+* `SQLSERVERPORT` - your Azure SQL Database server port (if it 1433 - don't put anything); 
 * `DATABASE` - your Azure SQL Database name;
 * `SCRIPT` - name of file in blob storage should be executed (case sensitive).
