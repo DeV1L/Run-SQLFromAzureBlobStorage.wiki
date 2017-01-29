@@ -21,4 +21,4 @@ During this you have to specify input parameters:
 * `SQLSERVER` - your Azure SQL Database server name;
 * `SQLSERVERPORT` - your Azure SQL Database server port (basically 1433); 
 * `DATABASE` - your Azure SQL Database name;
-* `SCRIPT` - name of file in blob storage should be executed.
+* `SCRIPT` - name of file in blob storage should be executed (case sensitive).
